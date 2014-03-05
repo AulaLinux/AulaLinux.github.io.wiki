@@ -78,11 +78,11 @@ Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer un
 
 ### Consejos y trucos
 
-No trabajes nunca sobre master a no ser que sea estrictamente necesario, piensa en esta rama como un canal directo entre tu versión local del proyecto y la del repositorio. Haz ramas siempre que puedas y cuando creas que todo está como debe estar, cámbiate a master y haz merge de la rama donde estabas.
+**No trabajes sobre master** a no ser que sea estrictamente necesario, piensa en esta rama como un canal directo entre tu versión local del proyecto y la del repositorio. Haz ramas siempre que puedas y cuando creas que todo está como debe estar, cámbiate a master y haz merge de la rama donde estabas.
 
-Pon comentarios útiles. Los comentarios en los commits son tan importantes (o más) que los comentarios del código. Se puede caer en la tentación, sobretodo si se trabaja solo, de poner comentarios tipo "hola", "subiendo cambios", "haciendo cosas", etc. Por lo general, si un cambio es importante, coméntalo de manera breve (los carácteres son limitados). Ten en cuenta que en el commit aparece tu nombre y correo y otro programador enfurecido puede querer que le expliques qué cambios hiciste cuando comentaste "cambiado aquella cosa que hacía aquello otro".
+**Pon comentarios útiles**. Los comentarios en los commits son tan importantes (o más) que los comentarios del código. Se puede caer en la tentación, sobretodo si se trabaja solo, de poner comentarios tipo "hola", "subiendo cambios", "haciendo cosas", etc. Por lo general, si un cambio es importante, coméntalo de manera breve (los carácteres son limitados). Ten en cuenta que en el commit aparece tu nombre y correo y otro programador enfurecido puede querer que le expliques qué cambios hiciste cuando comentaste "cambiado aquella cosa que hacía aquello otro".
 
-En el directorio donde hayas inicializado el repositorio, encontrarás un archivo oculto llamado .gitignore. En este archivo se especifican una serie de reglas y expresiones que le dirán a git qué archivos NO debe hacer seguimiento ni subir al repositorio. Eres libre de editar este archivo para que git no haga seguimiento de archivo intermedios de compilación, pdfs, txt, o un archivo en concreto.
+En el directorio donde hayas inicializado el repositorio, encontrarás un archivo oculto llamado **.gitignore**. En este archivo se especifican una serie de reglas y expresiones que le dirán a git qué archivos NO debe hacer seguimiento ni subir al repositorio. Eres libre de editar este archivo para que git no haga seguimiento de archivo intermedios de compilación, pdfs, txt, o un archivo en concreto.
 
 
 ## Referencias
