@@ -6,6 +6,7 @@ Lo primero que debemos hacer es instalar los paquetes pssh y ssh: `apt-get -y in
 Una vez instalados debemos crear claves de cifrado privadas y públicas. Para ello utilizaremos el comando `ssh-keygen`
 
 Nos pregurntará  si deseamos crear la clave en el fichero /root/.ssh/id_rsa.pub le damos a enter
+
 Luego preguntará una passphrase y la confirmación, le damos a enter dos veces para no introducir ninguna.
 
 Ya tenemos creadas las claves privadas y públicas, ahora debemos enviar la clave publica a cada uno de los PC's que queremos que ejecuten comandos de forma paralela.
