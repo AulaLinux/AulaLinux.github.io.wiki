@@ -8,7 +8,9 @@ Luego preguntará una passphrase y la confirmación, le damos a enter dos veces 
 
 Ya tenemos creadas las claves privadas y públicas, ahora debemos enviar la clave publica a cada uno de los PC's que queremos que ejecuten comandos de forma paralela.
 Para ello enviaremos mediante **scp** a las máquinas. 
+
 Accedemos al directorio donde se encuentra `cd ~/.ssh/`
+
 Ejecutamos este comando para cada IP de las máquinas `scp id_rsa.pub root@172.19.33.10:~/.ssh` 
 
 La clave publica de la máquina del PC de administrador ya se encuentran en las máquinas clientes. 
