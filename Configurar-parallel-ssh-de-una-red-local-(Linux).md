@@ -38,7 +38,9 @@ Esto creará dos ficheros que en principio son las claves autorizadas a mandar c
 Debemos realizar estos comandos una vez hemos pasado el fichero **id_rsa.pub** a cada máquina, y desde cada máquina ejecutar los comandos anteriores. Por último comprobar que se ha realizado correctamente la configuración con
 
 `sudo parallel-ssh -h /root/pssh_hosts "modprobe pcspkr;sh /root/StarWars.sh;modprobe -r pcspkr" `
- 
-### Configurar los PC's
 
+_Nota: El fichero **/root/pssh_hosts** contiene todas las IPs de las maquinas que qeuremos que ejecuten en paralelo _
+ 
 ### Scripts útiles
+
+Pondré un link al repositorio de scripts útiles para la administración del aula. 
