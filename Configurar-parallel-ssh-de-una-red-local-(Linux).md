@@ -23,17 +23,21 @@ En los PC's a los que queremos enviar comandos por parallel-ssh debemos instalar
 
 Una vez que tenemos la clave pública del PC de administrador, debemos ejecutar los siguientes comandos
 
-`cd ~/.ssh
+`cd ~/.ssh`
 	
-cat id_rsa.pub >> authorized_keys2
+`cat id_rsa.pub >> authorized_keys2`
 
-cat id_rsa.pub >> authorized_keys
+`cat id_rsa.pub >> authorized_keys`
 
-chmod 640 authorized_keys authorized_keys2
+`chmod 640 authorized_keys authorized_keys2`
 
-exit
-`
+`exit`
+
 Esto creará dos ficheros que en principio son las claves autorizadas a mandar comandos de parallel a las máquinas.
+
+Debemos realizar estos comandos una vez hemos pasado el fichero **id_rsa.pub** a cada máquina, y desde cada máquina ejecutar los comandos anteriores. Por último comprobar que se ha realizado correctamente la configuración con
+
+`sudo parallel-ssh -h /root/pssh_hosts "modprobe pcspkr;sh /root/StarWars.sh;modprobe -r pcspkr" `
  
 ### Configurar los PC's
 
