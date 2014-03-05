@@ -5,7 +5,7 @@
 
 ## Comandos básicos
 
-### Estado y Ramas
+### Estado
 
 `git init`
 Este comando permite iniciar un repositorio en un directorio
@@ -15,12 +15,6 @@ Nos permite ver el estado de nuestro rama, si hay archivos modificados y qué po
 
 `git log`
 Muestra un historial de los cambios hecho en el repositorio, nos dice el nombre y el correo de la persona que hizo cada cambio y un hash por si queremos referirnos a el con comandos de git.
-
-`git branch`
-Muestra las ramas del repo y marca con un '*' en cual te encuentras
-
-`git checkout -b "nombre_rama"`
-Crea una rama nueva a partir de la rama donde te encuentras
 
 
 ### Cambios
@@ -37,9 +31,34 @@ Podemos ahorrar escribiendo el commit de las siguientes formas:
 * `git commit -m "mensaje"` Confirma los cambios que se hayan hecho en los archivo e incluye el mensaje.
 * `git commit -am "mensaje"` Si además de cambios has introducido nuevos ficheros, con este comando podrás añadirlos directamente y además hacer un commit.
 
+### Ramas
+
+`git branch`
+Muestra las ramas del repo y marca con un '*' en cual te encuentras
+
+`git checkout "nombre_rama"`
+Con este comando saltamos de una rama a otra, en nuestro directorio ahora tendremos la versión más actualizada de la rama objetivo del comando.
+
+`git checkout -b "nombre_rama"`
+Crea una rama nueva a partir de la rama donde te encuentras.
+
+`git merge`
+Permite "juntar" dos ramas. Si nos situamos en una rama y hacemos merge con otra, el resultado será que en la rama donde nos hemos situado tendremos los cambios efectuados en la rama objetivo. Por ejemplo:
+`git checkout master`
+`git merge rama_objetivo`
+Tendremos como resultado los cambios de la rama objetivo en nuestro rama master.
 
 ### Servidor
 
 `git pull`
-Este comando nos permite bajarnos la última
+Este comando nos permite bajarnos la última versión del servidor. Generalmente nos bajamos la versión de la rama en la que estemos situados, pero también podemos hacer referencia al origen de la rama:
+`git pull origin "nombre_rama"`
+
+`git push`
+Es el análogo del comando anterior, solo que este sirve para subir los cambios a la rama deseada del repositorio. Si quieres enviar tu rama maestra (master) a tu servidor origen (origin), ejecutarías esto para enviar tu trabajo al servidor:
+`git push origin master`
+
+
+
+
 
