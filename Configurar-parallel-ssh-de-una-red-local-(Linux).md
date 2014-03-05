@@ -23,11 +23,15 @@ En los PC's a los que queremos enviar comandos por parallel-ssh debemos instalar
 
 Una vez que tenemos la clave pública del PC de administrador, debemos ejecutar los siguientes comandos
 
-`	cd ~/.ssh
-	cat id_rsa.pub >> authorized_keys2
-	cat id_rsa.pub >> authorized_keys
-	chmod 640 authorized_keys authorized_keys2
-	exit
+`cd ~/.ssh
+	
+cat id_rsa.pub >> authorized_keys2
+
+cat id_rsa.pub >> authorized_keys
+
+chmod 640 authorized_keys authorized_keys2
+
+exit
 `
 Esto creará dos ficheros que en principio son las claves autorizadas a mandar comandos de parallel a las máquinas.
  
