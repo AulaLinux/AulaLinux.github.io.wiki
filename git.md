@@ -3,7 +3,7 @@ Esta guía pretende hacer una introducción rápida al servicio de control de ve
 ## Instalación
 
 * Linux: `sudo apt-get install git`
-* Windows: 
+* Windows & Mac: [Git Download](http://git-scm.com/download/)
 
 ## Comandos básicos
 
@@ -66,4 +66,20 @@ Es el análogo del comando anterior, solo que este sirve para subir los cambios 
 Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer una copia exacta de lo que hay ahora mismo, esta copia es totalmente funcional con los comandos de git anteriormente comentados.
 
 
+## Deshaciendo cambios
 
+
+## Referencias
+
+Por favor, consulta la [página oficial de git](http://git-scm.com/) donde encontrarás una documentación más amplia y profunda.
+
+### Consulta
+
+http://librosweb.es/pro_git/
+
+http://pcottle.github.io/learnGitBranching/
+
+### Tutoriales
+http://try.github.io/levels/1/challenges/1
+
+https://www.codeschool.com/courses/try-git
