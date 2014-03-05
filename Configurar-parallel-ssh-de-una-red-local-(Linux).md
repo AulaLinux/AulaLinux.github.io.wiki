@@ -39,7 +39,7 @@ Debemos realizar estos comandos una vez hemos pasado el fichero **id_rsa.pub** a
 
 `sudo parallel-ssh -h /root/pssh_hosts "modprobe pcspkr;sh /root/StarWars.sh;modprobe -r pcspkr" `
 
-_Nota: El fichero **/root/pssh_hosts** contiene todas las IPs de las maquinas que qeuremos que ejecuten en paralelo _
+_Nota: El fichero_ **/root/pssh_hosts** _contiene todas las IPs de las maquinas que queremos que ejecuten en paralelo _
  
 ### Scripts útiles
 
