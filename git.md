@@ -1,3 +1,5 @@
+Esta guía pretende hacer una introducción rápida al servicio de control de versiones git, no es ni mucho menos una guía definitiva ni oficial. El propósito de esta guía es de consulta rápida y no de documentación.
+
 ## Instalación
 
 * Linux: `sudo apt-get install git`
@@ -58,7 +60,10 @@ Este comando nos permite bajarnos la última versión del servidor. Generalmente
 Es el análogo del comando anterior, solo que este sirve para subir los cambios a la rama deseada del repositorio. Si quieres enviar tu rama maestra (master) a tu servidor origen (origin), ejecutarías esto para enviar tu trabajo al servidor:
 `git push origin master`
 
-
+`git clone`
+"clonamos" en el directorio donde estemos situados cuando ejecutamos el comando. El comando debe incluir la referencia al repositorio, normalmente una URL, por ejemplo:
+`git clone https://github.com/AulaLinux/AulaLinux.github.io.git`
+Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer una copia exacta de lo que hay ahora mismo, esta copia es totalmente funcional con los comandos de git anteriormente comentados.
 
 
 
