@@ -1,7 +1,9 @@
 ### Preparación PC del administrador
+(Todos los comandos se realizan con el usuario **root**)
+
 Lo primero que debemos hacer es instalar los paquetes pssh y ssh: `apt-get -y install pssh ssh`
 
-Una vez instalados debemos crear claves de cifrado privadas y públicas. Para ello utilizaremos el comando `ssh-keygen` en modo **root**
+Una vez instalados debemos crear claves de cifrado privadas y públicas. Para ello utilizaremos el comando `ssh-keygen`
 
 Nos pregurntará  si deseamos crear la clave en el fichero /root/.ssh/id_rsa.pub le damos a enter
 Luego preguntará una passphrase y la confirmación, le damos a enter dos veces para no introducir ninguna.
