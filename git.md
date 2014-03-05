@@ -66,12 +66,12 @@ Es el análogo del comando anterior, solo que este sirve para subir los cambios 
 Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer una copia exacta de lo que hay ahora mismo, esta copia es totalmente funcional con los comandos de git anteriormente comentados.
 
 
-## Deshaciendo cambios
+### Deshaciendo cambios
 
 
 ## Referencias
 
-Por favor, consulta la [página oficial de git](http://git-scm.com/) donde encontrarás una documentación más amplia y profunda.
+Por favor, consulta la [página oficial de git](http://git-scm.com/) donde encontrarás una documentación más amplia y profunda sobre git.
 
 ### Consulta
 
