@@ -1,8 +1,15 @@
-### Preparación de los PC's
-
 ### Preparación PC del administrador
+Lo primero que debemos hacer es instalar los paquetes pssh y ssh: `apt-get -y install pssh ssh`
+Una vez instalados debemos crear claves de cifrado privadas y públicas. Para ello utilizaremos el comando `ssh-keygen` en modo **root**
+Nos pregurntará  si deseamos crear la clave en el fichero /root/.ssh/id_rsa.pub le damos a enter
+Luego preguntará una passphrase y la confirmación, le damos a enter dos veces para no introducir ninguna.
 
+Ya tenemos creadas las claves privadas y puúblicas, ahora debemos enviar la clave publica a cada uno de los PC's que queremos que ejecuten comandos de forma paralela.
+Para ello enviaremos mediante **scp** a las máquinas. 
+
+### Preparación de los PC's
+En los PC's a los que queremos enviar comandos por parallel-ssh debemos instalar el paquete ssh con el siguiente comando en modo root: `apt-get -y install ssh`
+ 
 ### Configurar los PC's
 
 ### Scripts útiles
-
