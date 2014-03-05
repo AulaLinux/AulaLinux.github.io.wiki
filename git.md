@@ -45,10 +45,17 @@ Con este comando saltamos de una rama a otra, en nuestro directorio ahora tendre
 Crea una rama nueva a partir de la rama donde te encuentras.
 
 `git merge`
-Permite "juntar" dos ramas. Si nos situamos en una rama y hacemos merge con otra, el resultado será que en la rama donde nos hemos situado tendremos los cambios efectuados en la rama objetivo. Por ejemplo:
+Permite "juntar" dos ramas. Si nos situamos en una rama y hacemos merge con otra, el resultado será que en la rama donde nos hemos situado tendremos los cambios efectuados en la rama objetivo. 
+Por ejemplo:
 `git checkout master`
 `git merge rama_objetivo`
 Tendremos como resultado los cambios de la rama objetivo en nuestro rama master.
+
+`git branch -D`
+Borra definitivamente una rama local.
+
+`git push origin :nombre_rama`
+Borra una rama del repositorio en el servidor.
 
 ### Servidor
 
@@ -61,12 +68,19 @@ Es el análogo del comando anterior, solo que este sirve para subir los cambios 
 `git push origin master`
 
 `git clone`
-"clonamos" en el directorio donde estemos situados cuando ejecutamos el comando. El comando debe incluir la referencia al repositorio, normalmente una URL, por ejemplo:
-`git clone https://github.com/AulaLinux/AulaLinux.github.io.git`
+"clonamos" en el directorio donde estemos situados cuando ejecutamos el comando. El comando debe incluir la referencia al repositorio, normalmente una URL.
+Por ejemplo:`git clone https://github.com/AulaLinux/AulaLinux.github.io.git`
 Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer una copia exacta de lo que hay ahora mismo, esta copia es totalmente funcional con los comandos de git anteriormente comentados.
 
 
 ### Deshaciendo cambios
+
+
+### Consejos y trucos
+
+No trabajes nunca sobre master a no ser que sea estrictamente necesario, piensa en esta rama como un canal directo entre tu versión local del proyecto y la del repositorio. Haz ramas siempre que puedas y cuando creas que todo está como debe estar, cámbiate a master y haz merge de la rama donde estabas.
+
+En el directorio donde hayas inicializado el repositorio, encontrarás un archivo oculto llamado .gitignore. En este archivo se especifican una serie de reglas y expresiones que le dirán a git qué archivos NO debe hacer seguimiento ni subir al repositorio. Eres libre de editar este archivo para que git no haga seguimiento de archivo intermedios de compilación, pdfs, txt, o un archivo en concreto.
 
 
 ## Referencias
