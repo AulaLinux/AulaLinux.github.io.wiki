@@ -19,7 +19,17 @@ Ejecutamos este comando para cada IP de las máquinas `scp id_rsa.pub root@172.1
 La clave publica de la máquina del PC de administrador ya se encuentran en las máquinas clientes. 
 
 ### Preparación de los PC's
-En los PC's a los que queremos enviar comandos por parallel-ssh debemos instalar el paquete ssh con el siguiente comando en modo root: `apt-get -y install ssh`
+En los PC's a los que queremos enviar comandos por parallel-ssh debemos instalar el paquete ssh con el siguiente comando: `apt-get -y install ssh`
+
+Una vez que tenemos la clave pública del PC de administrador, debemos ejecutar los siguientes comandos
+
+`	cd ~/.ssh
+	cat id_rsa.pub >> authorized_keys2
+	cat id_rsa.pub >> authorized_keys
+	chmod 640 authorized_keys authorized_keys2
+	exit
+`
+Esto creará dos ficheros que en principio son las claves autorizadas a mandar comandos de parallel a las máquinas.
  
 ### Configurar los PC's
 
