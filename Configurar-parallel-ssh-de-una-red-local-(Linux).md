@@ -1,6 +1,6 @@
-# Preparación de los PC's
+## Preparación de los PC's
 
-# Preparación PC del administrador
+## Preparación PC del administrador
 
-# Configurar los PC's
+## Configurar los PC's
 
