@@ -73,7 +73,7 @@ Por ejemplo:`git clone https://github.com/AulaLinux/AulaLinux.github.io.git`
 Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer una copia exacta de lo que hay ahora mismo, esta copia es totalmente funcional con los comandos de git anteriormente comentados.
 
 
-### Deshaciendo cambios
+### Deshaciendo cambios (En desarrollo)
 
 
 ### Consejos y trucos
