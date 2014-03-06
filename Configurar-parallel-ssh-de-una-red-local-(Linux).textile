@@ -43,4 +43,4 @@ _Nota: El fichero_ **/root/pssh_hosts** _contiene todas las IPs de las maquinas 
  
 ### Scripts útiles
 
-Pondré un link al repositorio de scripts útiles para la administración del aula. 
+En la carpeta scripts del repositorio están colgados los diferentes scripts usados por los administradores para facilitar tareas. ( encendido de PCs, apagado, enviar mensajes, etc ) 
