@@ -60,7 +60,7 @@ Borra una rama del repositorio en el servidor.
 ### Servidor
 
 `git pull`
-Este comando nos permite bajarnos la última versión del servidor. Generalmente nos bajamos la versión de la rama en la que estemos situados, pero también podemos hacer referencia al origen de la rama:
+Este comando nos permite bajarnos la última versión del servidor (o de la rama a la que hagamos referencia). Generalmente nos bajamos la versión de la rama en la que estemos situados, pero también podemos hacer referencia al origen de la rama:
 `git pull origin "nombre_rama"`
 
 `git push`
