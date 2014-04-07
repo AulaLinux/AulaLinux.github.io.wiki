@@ -85,9 +85,6 @@ Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer un
 En el directorio donde hayas inicializado el repositorio, puedes añadir un archivo oculto llamado **.gitignore**. En este archivo se especifican una serie de reglas y expresiones que le dirán a git qué archivos NO debe hacer seguimiento ni subir al repositorio. Eres libre de editar este archivo para que git no haga seguimiento de archivo intermedios de compilación, pdfs, txt, o un archivo en concreto.
 
 
-***
-
-
 ##Otros comandos
 
 
@@ -106,6 +103,10 @@ p.ej: `git tag -l 'v1.*'` Lista todas las versiones que empiecen por 'v1.'.
 Para ver las etiquetas en el repo de GitHub, seleccionar el botón de las ramas y luego la pestaña de Tags.
 
 Info: [Tags en git](http://git-scm.com/book/es/Fundamentos-de-Git-Creando-etiquetas)
+
+
+***
+
 
 
 ## Referencias
