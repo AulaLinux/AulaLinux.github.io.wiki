@@ -85,7 +85,13 @@ Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer un
 En el directorio donde hayas inicializado el repositorio, puedes añadir un archivo oculto llamado **.gitignore**. En este archivo se especifican una serie de reglas y expresiones que le dirán a git qué archivos NO debe hacer seguimiento ni subir al repositorio. Eres libre de editar este archivo para que git no haga seguimiento de archivo intermedios de compilación, pdfs, txt, o un archivo en concreto.
 
 
-##Tags
+***
+
+
+##Otros comandos
+
+
+###Tags
 
 Un tag sirve para poner la versión en la que se encuentra el proyecto (v1.0, v1.0.1, v1.2, etc). Permite ver las diferentes partes del desarrollo del proyecto de una forma fácil y rápida.
 
