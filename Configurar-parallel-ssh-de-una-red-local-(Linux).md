@@ -44,7 +44,7 @@ Una vez realizados los pasos anteriores, desde el pc Administrador realizaremos 
 
 `ssh usuari@172.19.33.XX`   XX ip de cada PC
 	
-yes a la autentificación
+`yes` en el moento de pedir la autentificación
 
  Por último comprobar que se ha realizado correctamente la configuración con
 
