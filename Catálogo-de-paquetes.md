@@ -22,3 +22,5 @@ Listado de paquetes de las imagenes virtuales.
 * apache2
 * apache2-utils
 * vim
+
+> sudo apt-get install $(< software.txt) -y
