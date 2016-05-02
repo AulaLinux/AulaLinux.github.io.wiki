@@ -72,10 +72,6 @@ Es el análogo del comando anterior, solo que este sirve para subir los cambios 
 Por ejemplo:`git clone https://github.com/AulaLinux/AulaLinux.github.io.git`
 Clonaría este repositorio en un directorio. Con clonar nos referimos a hacer una copia exacta de lo que hay ahora mismo, esta copia es totalmente funcional con los comandos de git anteriormente comentados.
 
-
-### Deshaciendo cambios (En desarrollo)
-
-
 ### Consejos y trucos
 
 **No trabajes sobre master** a no ser que sea estrictamente necesario, piensa en esta rama como un canal directo entre tu versión local del proyecto y la del repositorio. Haz ramas siempre que puedas y cuando creas que todo está como debe estar, cámbiate a master y haz merge de la rama donde estabas.
